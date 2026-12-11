@@ -2,6 +2,7 @@ import React from "react";
 import { generateRandomQuestionFromPdfs, checkAnswerWithExplanation } from "./quizService.js";
 import { generateStudyPlan } from "./ai/studyPlan.js";
 import { generateVariantQuestion } from "./ai/generateVariantQuestion.js";
+import { toCsvCell } from "./csv.js";
 import {
   loadStoredPDFs,
   storePDFs,
@@ -630,7 +631,7 @@ export default function App() {
         const headers = Object.keys(rows[0]).join(",");
         const body = rows.map((row) =>
           Object.values(row)
-            .map((v) => `"${String(v).replace(/"/g, '""')}"`)
+            .map(toCsvCell)
             .join(",")
         );
         content = [headers, ...body].join("\n");
