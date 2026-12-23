@@ -1,6 +1,5 @@
 # QuizCraftQA
 
-[![Deploy](https://github.com/SUDARSHANCHAUDHARI/QuizCraftQA/actions/workflows/deploy.yml/badge.svg)](https://github.com/SUDARSHANCHAUDHARI/QuizCraftQA/actions/workflows/deploy.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Live Demo](https://img.shields.io/badge/Live-Demo-green)](https://sudarshanchaudhari.github.io/QuizCraftQA/)
 
