@@ -41,23 +41,25 @@ Open `http://localhost:5173` in your browser.
 
 ## Sample PDFs for Testing
 
-The `ISTQB/` folder contains official ISTQB syllabus PDFs you can use immediately to test the app:
+Download a syllabus PDF from its official ISTQB page to test the app:
 
-| File | Syllabus |
-|------|----------|
-| `ISTQB_CTFL_Syllabus_v4.0.1.pdf` | Foundation Level v4.0.1 *(start here)* |
-| `ISTQB-CTAL-TA-Syllabus-v4.0-EN.pdf` | Advanced Level — Test Analyst v4.0 |
-| `ISTQB-CTAL-TTA_Syllabus_v4.0.pdf` | Advanced Level — Technical Test Analyst v4.0 |
-| `ISTQB_CTAL-TM_Syllabus_v3.0_ALL_.pdf` | Advanced Level — Test Manager v3.0 |
-| `ISTQB_CTAL-TAE_Syllabus_v2.0.pdf` | Advanced Level — Test Automation Engineer v2.0 |
-| `ISTQB-CT-MAT_Syllabus_v1.0_2019_EN_.pdf` | Specialist — Mobile Application Testing |
-| `ISTQB_CT-AI_Syllabus_v1.0.pdf` | Specialist — AI Testing |
-| `ISTQB_CT-MBT_-_Syllabus_Version_v1.1.pdf` | Specialist — Model-Based Testing |
-| `istqb-test-automation-strategy-syllabus.pdf` | Specialist — Test Automation Strategy |
+| Syllabus | Official page |
+|----------|---------------|
+| Foundation Level v4.0.1 *(start here)* | [CTFL](https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/) |
+| Advanced Level — Test Analyst v4.0 | [CTAL-TA](https://istqb.org/certifications/certified-tester-advanced-level-test-analyst/) |
+| Advanced Level — Technical Test Analyst v4.0 | [CTAL-TTA](https://istqb.org/certifications/certified-tester-advanced-level-technical-test-analyst-ctal-tta/) |
+| Advanced Level — Test Management v3.0 | [CTAL-TM](https://istqb.org/certifications/certified-tester-advanced-level-test-management-ctal-tm-v3-0/) |
+| Advanced Level — Test Automation Engineering v2.0 | [CTAL-TAE](https://istqb.org/certifications/certified-tester-advanced-level-test-automation-engineering-ctal-tae-v2-0/) |
+| Specialist — Mobile Application Testing v1.0 | [CT-MAT](https://istqb.org/certifications/certified-tester-mobile-application-testing-ct-mat/) |
+| Specialist — AI Testing v2.0 | [CT-AI](https://istqb.org/certifications/certified-tester-ai-testing-ct-ai/) |
+| Specialist — Model-Based Tester v1.1 | [CT-MBT](https://istqb.org/certifications/certified-tester-model-based-tester-ct-mbt/) |
+| Specialist — Test Automation Strategy v1.0 | [CT-TAS](https://istqb.org/certifications/certified-tester-test-automation-strategy-ct-tas/) |
+
+The syllabi belong to ISTQB and are not included in this repository.
 
 **To load a sample PDF:**
 1. Click **Upload PDF** in the app
-2. Select any file from the `ISTQB/` folder
+2. Select the syllabus PDF you downloaded
 3. Click **Generate Question** to start quizzing
 
 ## Build for Production
@@ -107,7 +109,6 @@ pnpm run test:coverage
 ## Project Structure
 
 ```
-ISTQB/                            # Sample ISTQB syllabus PDFs for testing
 src/
 ├── App.js                        # Root component — state, handlers, routing
 ├── main.jsx                      # React entry point

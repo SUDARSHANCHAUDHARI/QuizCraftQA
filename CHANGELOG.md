@@ -4,6 +4,9 @@ All notable changes to QuizCraftQA are documented here.
 
 ## [Unreleased]
 
+### Removed
+- ISTQB syllabus PDFs in `ISTQB/`; the README now links to the official ISTQB pages
+
 ## [1.1.0] - 2026-03-26
 
 ### Added
